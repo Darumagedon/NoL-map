@@ -100,7 +100,9 @@
     "lat": 40.602223,
     "lng": 140.471083,
     "status": "active",
-    "tags": [],
+    "tags": [
+      "低貸専門"
+    ],
     "smart_slot_introduced": false,
     "pworld_url": "https://www.p-world.co.jp/aomori/asahi-dotemachi.htm",
     "dmm_url": null
@@ -402,19 +404,6 @@
     "dmm_url": null
   },
   {
-    "store_id": "S035",
-    "name": "スコーピオン富士見店",
-    "address": "埼玉県富士見市ふじみ野西4-18-5",
-    "pref_code": "11.0",
-    "lat": 35.856611,
-    "lng": 139.514698,
-    "status": "active",
-    "tags": [],
-    "smart_slot_introduced": false,
-    "pworld_url": "https://www.p-world.co.jp/saitama/scorpion-f.htm",
-    "dmm_url": null
-  },
-  {
     "store_id": "S036",
     "name": "スコーピオン志木店",
     "address": "埼玉県志木市上宗岡2-10-20",
@@ -467,19 +456,6 @@
     "tags": [],
     "smart_slot_introduced": false,
     "pworld_url": "https://www.p-world.co.jp/chiba/pstage-max.htm",
-    "dmm_url": null
-  },
-  {
-    "store_id": "S040",
-    "name": "横田ジャンボ",
-    "address": "千葉県袖ケ浦市横田460",
-    "pref_code": "12.0",
-    "lat": 35.385234,
-    "lng": 140.032289,
-    "status": "active",
-    "tags": [],
-    "smart_slot_introduced": false,
-    "pworld_url": "https://www.p-world.co.jp/chiba/jumbo-y.htm",
     "dmm_url": null
   },
   {
@@ -587,19 +563,6 @@
     "tags": [],
     "smart_slot_introduced": false,
     "pworld_url": "https://www.p-world.co.jp/tokyo/towars-kanouya.htm",
-    "dmm_url": null
-  },
-  {
-    "store_id": "S050",
-    "name": "じゃらん六三四",
-    "address": "東京都大島町差木地字沖の根1026-131",
-    "pref_code": "13.0",
-    "lat": 34.68864,
-    "lng": 139.43553,
-    "status": "active",
-    "tags": [],
-    "smart_slot_introduced": false,
-    "pworld_url": "https://www.p-world.co.jp/tokyo/jaran634.htm",
     "dmm_url": null
   },
   {
@@ -784,19 +747,6 @@
     "dmm_url": "https://p-town.dmm.com/shops/aichi/6036"
   },
   {
-    "store_id": "S066",
-    "name": "APAN CLUB WCS",
-    "address": "愛知県豊田市西町6-1-6",
-    "pref_code": "23.0",
-    "lat": 35.086959,
-    "lng": 137.154246,
-    "status": "active",
-    "tags": [],
-    "smart_slot_introduced": false,
-    "pworld_url": "https://www.p-world.co.jp/aichi/apan-wakamiya.htm",
-    "dmm_url": null
-  },
-  {
     "store_id": "S067",
     "name": "Peace Spot",
     "address": "愛知県豊田市大林町10-21-3",
@@ -848,19 +798,6 @@
     "tags": [],
     "smart_slot_introduced": false,
     "pworld_url": "https://www.p-world.co.jp/osaka/tenichi-terada.htm",
-    "dmm_url": null
-  },
-  {
-    "store_id": "S071",
-    "name": "BUN . EI",
-    "address": "大阪府大阪市平野区平野市町2-10-18",
-    "pref_code": "27.0",
-    "lat": 34.625054,
-    "lng": 135.559771,
-    "status": "active",
-    "tags": [],
-    "smart_slot_introduced": false,
-    "pworld_url": "https://www.p-world.co.jp/osaka/bun-ei.htm",
     "dmm_url": null
   },
   {
@@ -1018,19 +955,6 @@
     "dmm_url": "https://p-town.dmm.com/shops/fukuoka/10677"
   },
   {
-    "store_id": "S085",
-    "name": "REGAL比田勝店",
-    "address": "長崎県対馬市上対馬町比田勝832-3",
-    "pref_code": "42.0",
-    "lat": 34.6546369,
-    "lng": 129.4641746,
-    "status": "active",
-    "tags": [],
-    "smart_slot_introduced": false,
-    "pworld_url": "https://www.p-world.co.jp/nagasaki/beads.htm",
-    "dmm_url": null
-  },
-  {
     "store_id": "S086",
     "name": "REGAL豊玉店",
     "address": "長崎県対馬市豊玉町仁位字坂ノ間1161番地1",
@@ -1139,19 +1063,6 @@
     "smart_slot_introduced": false,
     "pworld_url": "https://www.p-world.co.jp/kagoshima/marumitsu-kirishima.htm",
     "dmm_url": "https://p-town.dmm.com/shops/kagoshima/11084"
-  },
-  {
-    "store_id": "S097",
-    "name": "PARLOR 21ネオ",
-    "address": "鹿児島県鹿児島市坂元町37番36号",
-    "pref_code": "46.0",
-    "lat": 31.625732,
-    "lng": 130.552996,
-    "status": "active",
-    "tags": [],
-    "smart_slot_introduced": false,
-    "pworld_url": "https://www.p-world.co.jp/kagoshima/neo21.htm",
-    "dmm_url": null
   },
   {
     "store_id": "S098",
